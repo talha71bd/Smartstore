@@ -1,0 +1,7 @@
+{
+  "name": "SmartStore Pro",
+  "description": "Professional SaaS-level Store Management & POS System with Admin Panel, Inventory, Due Ledger, and Analytics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
